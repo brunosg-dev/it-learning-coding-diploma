@@ -1,0 +1,162 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>BasketLab | Grocery Shop</title>
+
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <!-- HEADER -->
+    <header class="site-header">
+        <div class="container header-content">
+            <a href="#" class="logo">🛒 BasketLab</a>
+            <a href="#basket" class="basket-link">
+                My Basket <span id="cart-count">0</span>
+            </a>
+        </div>
+    </header>
+
+    <main class="container">
+
+        <!-- WELCOME SECTION -->
+        <section class="hero">
+            <span class="eyebrow">WELCOME TO BASKETLAB</span>
+            <h1>Fresh essentials, simple shopping.</h1>
+            <p>
+                Choose your groceries, add them to your basket,
+                and enjoy our special discounts.
+            </p>
+        </section>
+
+        <div class="shop-layout">
+
+            <!-- PRODUCTS SECTION -->
+            <section class="products" id="products">
+                <div class="section-heading">
+                    <h2>Our Products</h2>
+                    <p>Everyday essentials for your home.</p>
+                </div>
+
+                <div class="product-grid">
+
+                    <!-- MILK -->
+                    <article class="product-card">
+                        <div class="product-image milk">
+                            🥛
+                        </div>
+
+                        <div class="product-info">
+                            <h3>Fresh Milk</h3>
+                            <p class="description">1 litre of fresh milk</p>
+
+                            <p class="price">£1.50</p>
+
+                            <button class="add-to-cart" data-product="milk" type="button">
+                                Add to Basket
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- BREAD -->
+                    <article class="product-card">
+                        <div class="product-image bread">
+                            🍞
+                        </div>
+
+                        <div class="product-info">
+                            <h3>Fresh Bread</h3>
+                            <p class="description">Freshly baked loaf</p>
+
+                            <p class="price">£1.25</p>
+
+                            <button class="add-to-cart" data-product="bread" type="button">
+                                Add to Basket
+                            </button>
+                        </div>
+                    </article>
+
+                    <!-- RICE -->
+                    <article class="product-card">
+                        <div class="product-image rice">
+                            🍚
+                        </div>
+
+                        <div class="product-info">
+                            <h3>White Rice</h3>
+                            <p class="description">1kg bag of rice</p>
+
+                            <p class="price">£3.20</p>
+
+                            <button class="add-to-cart" data-product="rice" type="button">
+                                Add to Basket
+                            </button>
+                        </div>
+                    </article>
+
+                </div>
+            </section>
+
+            <!-- SHOPPING BASKET -->
+            <aside class="basket-panel" id="basket">
+
+                <div class="basket-header">
+                    <h2>Your Basket</h2>
+                    <span>🛍️</span>
+                </div>
+
+                <!-- JS will display products here -->
+                <div id="cart-items">
+                    <p class="empty-message">
+                        Your basket is empty.
+                        Add some products to get started!
+                    </p>
+                </div>
+
+                <!-- TOTALS -->
+                <div class="basket-summary">
+
+                    <div class="summary-row">
+                        <span>Subtotal</span>
+                        <span id="subtotal">£0.00</span>
+                    </div>
+
+                    <div class="summary-row discount">
+                        <span>Discount</span>
+                        <span id="discount">£0.00</span>
+                    </div>
+
+                    <div class="summary-row total">
+                        <span>Total</span>
+                        <span id="total">£0.00</span>
+                    </div>
+
+                </div>
+
+                <button id="clear-cart" class="clear-button">
+                    Clear Basket
+                </button>
+
+                <p class="offer">
+                    🎉 Special Offer: Buy 10 or more of the
+                    same product and get 50% off that product!
+                </p>
+
+            </aside>
+
+        </div>
+    </main>
+
+    <footer class="site-footer">
+        <p>BasketLab — JavaScript Learning Project</p>
+    </footer>
+
+</body>
+
+</html>
