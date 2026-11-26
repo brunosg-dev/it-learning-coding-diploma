@@ -1,5 +1,20 @@
 // BasketLab - Shopping Cart Challenge
+const store = {
+    milk: {
+        name: "Fresh Milk",
+        price: 1.50
+    },
+    bread: {
+        name: "Fresh Bread",
+        price: 1.25
+    },
+    rice: {
+        name: "White Rice",
+        price: 3.20
+    },
+};
 
+console.log(store);
 // 1. Store products and their prices
 
 // 2. Create an empty shopping cart

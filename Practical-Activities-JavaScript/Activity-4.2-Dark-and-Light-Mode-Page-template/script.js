@@ -10,6 +10,12 @@ function toggleMode() {
     cardElements.forEach(function (card) {
         card.classList.toggle("dark-mode");
     })
+    toggleButton.classList.toggle("dark-mode");
+    if (bodyElement.classList.contains("dark-mode")) {
+        toggleButton.textContent = "Switch to Light Mode";
+    } else {
+        toggleButton.textContent = "Switch to Dark Mode";
+    }
 };
 
 toggleButton.addEventListener("click", function () {
