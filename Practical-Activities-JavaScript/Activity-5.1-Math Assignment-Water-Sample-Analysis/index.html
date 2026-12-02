@@ -1,0 +1,101 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Water Sample Analysis</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+</head>
+
+<body>
+
+    <main class="dashboard">
+
+        <header>
+            <span class="label">Environmental Data Science</span>
+            <h1>Water Sample Analysis</h1>
+            <p>River toxicity monitoring and statistical analysis.</p>
+        </header>
+
+        <section class="overview">
+
+            <div class="info-card">
+                <span>Total Samples</span>
+                <h2>05</h2>
+            </div>
+
+            <div class="info-card">
+                <span>Analysis Method</span>
+                <h2>Mean</h2>
+            </div>
+
+        </section>
+
+        <section class="samples-section">
+
+            <h2>Water Sample Readings</h2>
+
+            <div class="samples">
+
+                <div class="sample-card">
+                    <div class="water-level" style="--level: 70%"></div>
+                    <strong>4.2</strong>
+                    <span>Sample 1</span>
+                </div>
+
+                <div class="sample-card">
+                    <div class="water-level" style="--level: 85%"></div>
+                    <strong>5.1</strong>
+                    <span>Sample 2</span>
+                </div>
+
+                <div class="sample-card">
+                    <div class="water-level" style="--level: 63.33%"></div>
+                    <strong>3.8</strong>
+                    <span>Sample 3</span>
+                </div>
+
+                <div class="sample-card">
+                    <div class="water-level" style="--level: 78.33%"></div>
+                    <strong>4.7</strong>
+                    <span>Sample 4</span>
+                </div>
+
+                <div class="sample-card">
+                    <div class="water-level" style="--level: 88.33%"></div>
+                    <strong>5.3</strong>
+                    <span>Sample 5</span>
+                </div>
+
+            </div>
+
+        </section>
+
+        <button id="calculateBtn">Calculate Mean</button>
+
+        <section class="result-card" aria-live="polite">
+
+            <p>Average Toxicity Level</p>
+            <h2 id="result">--</h2>
+            <span id="status">Waiting for calculation</span>
+
+        </section>
+
+        <section class="method">
+
+            <h3>Calculation Method</h3>
+            <p>Mean = Sum of all values / Number of samples</p>
+
+        </section>
+
+        <footer>
+            <p>JavaScript Essentials | Module 5 | Activity 5.1</p>
+            <p>Variables, For Loops &amp; Mathematical Operators</p>
+        </footer>
+
+    </main>
+
+</body>
+</html>
