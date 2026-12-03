@@ -1,11 +1,194 @@
 <!DOCTYPE html>
 <html lang="en">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Document</title>
+    <title>CSS Animation Challenge</title>
+    <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
-    
+
+    <!---------------- Header Section ---------------->
+
+    <header class="header">
+
+        <a href="#home" class="logo">MOTION<span>.</span></a>
+
+        <nav class="navigation">
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About us</a></li>
+                <li><a href="#purchase">Purchase</a></li>
+                <li><a href="#featured">Featured</a></li>
+                <li><a href="#contact">Contact us</a></li>
+            </ul>
+        </nav>
+
+    </header>
+
+    <main>
+
+        <!---------------- Hero Section ---------------->
+
+        <section class="hero-section" id="home">
+
+            <button class="slider-arrow prev" aria-label="Previous slide">
+                &#10094;
+            </button>
+
+            <div class="hero-content">
+                <h1>Designed to Move.</h1>
+                <p>Where creativity meets digital experience.</p>
+            </div>
+
+            <button class="slider-arrow next" aria-label="Next slide">
+                &#10095;
+            </button>
+
+            <div class="slider-dots">
+                <button class="dot active" aria-label="Slide 1"></button>
+                <button class="dot" aria-label="Slide 2"></button>
+                <button class="dot" aria-label="Slide 3"></button>
+            </div>
+
+        </section>
+
+        <!---------------- About Section ---------------->
+
+        <section class="about-section" id="about">
+
+            <div class="about-image">
+                <img src="images/about.jpg" alt="Modern creative workspace">
+            </div>
+
+            <div class="about-content">
+
+                <h2>Creativity in Motion</h2>
+
+                <p class="subtitle">
+                    Building experiences that make a difference.
+                </p>
+
+                <p>
+                    We combine modern design, technology and creativity
+                    to deliver engaging digital experiences.
+                </p>
+
+                <p>
+                    Our approach focuses on simplicity, innovation
+                    and meaningful interactions that bring ideas to life.
+                </p>
+
+                <a href="#contact" class="btn" id="purchase">
+                    Read more
+                </a>
+
+            </div>
+
+        </section>
+
+        <!---------------- Sponsors Section ---------------->
+
+        <section class="sponsors-section" id="featured">
+
+            <div class="sponsors-title">
+                <h2>Our Partners</h2>
+                <p>Working together to create something extraordinary.</p>
+            </div>
+
+            <div class="cards-section">
+
+                <div class="sponsor-card">NOVA</div>
+
+                <div class="sponsor-card">VERTEX</div>
+
+                <div class="sponsor-card">PULSE</div>
+
+                <div class="sponsor-card">AXIS</div>
+
+                <div class="sponsor-card">ORBIT</div>
+
+            </div>
+
+        </section>
+
+    </main>
+
+    <!---------------- Footer Section ---------------->
+
+    <footer class="footer" id="contact">
+
+        <div class="footer-content">
+
+            <!---------- Contact Form ---------->
+
+            <div class="contact-us">
+
+                <h2>Contact us</h2>
+                <p>Send us a message.</p>
+
+                <form class="contact-form">
+
+                    <label for="name">Full name</label>
+                    <input type="text" id="name" name="name" placeholder="Your full name" required>
+
+                    <label for="email">Email</label>
+                    <input type="email" id="email" name="email" placeholder="Your email" required>
+
+                    <label for="message">Message</label>
+                    <textarea id="message" name="message" placeholder="Your message" required></textarea>
+
+                    <button type="submit" class="btn">
+                        Submit
+                    </button>
+
+                </form>
+
+            </div>
+
+            <!---------- Sitemap ---------->
+
+            <div class="sitemap">
+
+                <h2>Sitemap</h2>
+                <p>All our pages.</p>
+
+                <ul>
+                    <li><a href="#home">Home</a></li>
+                    <li><a href="#about">About us</a></li>
+                    <li><a href="#purchase">Purchase</a></li>
+                    <li><a href="#featured">Featured</a></li>
+                    <li><a href="#contact">Contact us</a></li>
+                </ul>
+
+            </div>
+
+            <!---------- Company Information ---------->
+
+            <div class="footer-logo">
+
+                <a href="#home" class="logo">MOTION<span>.</span></a>
+
+                <p>Creative Digital Experiences</p>
+
+                <p>+44 0000 000000</p>
+
+                <p>hello@example.com</p>
+
+            </div>
+
+        </div>
+
+        <!---------- Copyright ---------->
+
+        <div class="footer-copyright">
+            <p>&copy; 2026 Motion. All rights reserved.</p>
+        </div>
+
+    </footer>
+
 </body>
+
 </html>
