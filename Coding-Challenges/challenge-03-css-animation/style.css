@@ -106,7 +106,7 @@ button {
 }
 
 /* preparation for the line*/
-.navigation a:hover
+.navigation a:hover,
 .navigation a:focus-visible {
     color: var(--accent-color);
 }
@@ -163,7 +163,7 @@ button {
 .slider-arrow {
     position: absolute;
     top: 50%;
-    transform: translateX(-50%);
+    transform: translateY(-50%);
     width: 45px;
     height: 45px;
     border: 1px solid var(--accent-color);
