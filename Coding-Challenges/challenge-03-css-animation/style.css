@@ -127,3 +127,109 @@ button {
     width: 100%;
 }
 
+/* ==============================
+   05. Hero Section
+================================= */
+
+.hero-section {
+    position: relative;
+    min-height: 450px;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: linear-gradient(135deg, var(--primary-color), var(--secondary-color));
+    color: var(--white);
+    padding: 60px 10%;
+    overflow: hidden;
+}
+
+.hero-content {
+    text-align: center;
+}
+
+.hero-content h1 {
+    font-size: clamp(36px, 5vw, 72px); /*--- I want my title to grow according to the screen width, but never be smaller than 36px or larger than 72px. ---*/
+    font-weight: 800;
+    color: var(--accent-color);
+    margin-bottom: 16px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    color: var(--light-grey);
+    letter-spacing: 1px;
+}
+
+.slider-arrow {
+    position: absolute;
+    top: 50%;
+    transform: translateX(-50%);
+    width: 45px;
+    height: 45px;
+    border: 1px solid var(--accent-color);
+    border-radius: 50%;
+    background-color: transparent;
+    color: var(--accent-color);
+    font-size: 20px;
+    transition: background-color 0.3s ease, color 0.3s ease;
+}
+
+.slider-arrow.prev {
+    left: 4%;
+}
+
+.slider-arrow.next {
+    right: 4%;
+}
+
+.slider-arrow:hover {
+    background-color: var(--accent-color);
+    color: var(--primary-color);
+}
+
+.slider-dots {
+    position: absolute;
+    bottom: 25%;
+    left: 50%;
+    transform: translateX(-50%);
+    display: flex;
+    gap: 12px;
+}
+
+    .dot {
+    width: 12px;
+    height: 12px;
+    border: none;
+    border-radius: 50%;
+    background-color: #666666;
+    transition: background-color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.dot.active,
+.dot:hover {
+    background-color: var(--accent-color);
+    transform: scale(1.2);
+}
+
+@keyframes fadeInUp {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.hero-content h1 {
+    animation: fadeInUp 1s ease both;
+}
+
+.hero-content p {
+    animation: fadeInUp 1s ease 0.3s both;
+}
+
+
+
