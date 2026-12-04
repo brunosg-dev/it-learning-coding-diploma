@@ -381,3 +381,141 @@ button {
     left: 150%;
 }
 
+/* ==============================
+   08. Footer Section
+================================= */
+
+.footer {
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.footer-content {
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 60px;
+    width: 84%;
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 60px 0;
+}
+
+
+.footer h2 {
+    font-size: 22px;
+    font-weight: 700;
+    color: var(--accent-color);
+    margin-bottom: 16px;
+}
+
+.footer p {
+    font-size: 14px;
+    color: var(--light-grey);
+    margin-bottom: 16px;
+}
+
+.contact-us form {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.contact-us input,
+.contact-us textarea {
+    width: 100%;
+    padding: 12px 14px;
+    background-color: var(--secondary-color);
+    color: var(--white);
+    border: 1px solid #444444;
+    border-radius: 6px;
+    font: inherit;
+    transition: border-color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.contact-us textarea {
+    min-height: 110px;
+    resize: vertical;
+}
+
+.contact-us input::placeholder,
+.contact-us textarea::placeholder {
+    color: #999999;
+}
+
+.contact-us .btn {
+    align-self: flex-start;
+    cursor: pointer;
+}
+
+.contact-us input:focus,
+.contact-us textarea:focus {
+    outline: none;
+    border-color: var(--accent-color);
+    box-shadow: 0 0 12px rgba(250, 204, 21, 0.25);
+}
+
+.sitemap ul {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+.sitemap,
+.footer-logo {
+    justify-self: center;
+}
+
+.sitemap a {
+    display: inline-block;
+    color: var(--light-grey);
+    font-size: 15px;
+    transition: color 0.3s ease,
+                transform 0.3s ease;
+}
+
+.sitemap a:hover,
+.sitemap a:focus-visible {
+    color: var(--accent-color);
+    transform: translateX(6px);
+}
+
+.footer-logo {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+.footer-logo .logo {
+    font-size: 36px;
+    transition: transform 0.3s ease;
+}
+
+.footer-logo .logo:hover {
+    transform: scale(1.08);
+}
+
+.footer-logo a:not(.logo) {  /*--Select all links within .footer-logo, except for those that have the .logo class.--*/
+    font-size: 14px;
+    color: var(--light-grey);
+    transition: color 0.3s ease;
+}
+
+.footer-logo a:not(.logo):hover {
+    color: var(--accent-color);
+}
+
+.footer-copyright {
+    padding: 20px 0;
+    background-color: #0d0d0d;
+    border-top: 1px solid #333333;
+    text-align: center;
+}
+
+.footer-copyright p {
+    font-size: 12px;
+    letter-spacing: 1px;
+    color: #999999;
+    margin: 0;
+}
