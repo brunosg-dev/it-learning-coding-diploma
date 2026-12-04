@@ -300,3 +300,84 @@ button {
     transform: translateY(-4px);
     box-shadow: 0 6px 15px rgba(0, 0, 0, 0.8);
 }
+
+/* ==============================
+   07. Sponsors Section
+================================= */
+
+.sponsors-section {
+    padding: 70px 8%;
+    background-color: var(--off-white);
+    text-align: center;
+}
+
+.sponsors-title {
+    margin-bottom: 40px;
+}
+
+.sponsors-title h2 {
+    font-size: clamp(28px, 3vw, 42px);
+    font-weight: 800;
+    margin-bottom: 10px;
+}
+
+.sponsors-title p {
+    font-size: 16px;
+    color: #555555;
+}
+
+.cards-section {
+    display: grid;
+    grid-template-columns: repeat(5, 1fr);
+    gap: 24px;
+}
+
+.sponsor-card {
+    position: relative ;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    min-height: 120px;
+    padding: 20px;
+    background-color: var(--secondary-color);
+    color: var(--white);
+    font-size: 22px;
+    font-weight: 800;
+    letter-spacing: 3px;
+    border: 1px solid transparent;    
+    border-radius: 8px;
+    overflow: hidden;
+    transition: transform 0.3s ease,
+                border-color 0.3s ease,
+                color 0.3s ease,
+                box-shadow 0.3s ease;
+}
+
+.sponsor-card:hover {
+    transform: translateY(-8px);
+    border-color: var(--accent-color);
+    color: var(--accent-color);
+    box-shadow: 0 8px 25px rgba(250, 204, 21, 0.25);
+}
+
+.sponsor-card::before {
+    content: "";
+    position: absolute;
+    top: 0;
+    left: -100%;
+    width: 50%;
+    height: 100%;
+    background: linear-gradient(
+        90deg,
+        transparent,
+        rgba(255, 255, 255, 0.3),
+        transparent
+    );
+    transform: skewX(-20deg);
+    transition: left 0.6s ease;
+}
+
+.sponsor-card:hover::before {
+    left: 150%;
+}
+
