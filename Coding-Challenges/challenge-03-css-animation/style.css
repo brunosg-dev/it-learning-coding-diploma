@@ -1,0 +1,129 @@
+/* ==============================
+   01. Design System
+================================= */
+
+:root { /*pseudo class*/
+    --primary-color: #121212;
+    --secondary-color: #242424;
+    --accent-color: #FACC15;
+    --light-grey: #E5E5E5;
+    --off-white: #F8F8F8;
+    --white: #FFFFFF;
+
+    --font-family: Arial, Helvetica, sans-serif;
+    --transition-speed: 0.3s;
+}
+
+/* ==============================
+   02. Reset
+================================= */
+
+*,
+*::before, /*pseudo elements*/
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* ==============================
+   03. Global Settings
+================================= */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-family);
+    background-color: var(--off-white);
+    color: var(--primary-color);
+    line-height: 1.6;
+}
+
+a {
+    text-decoration: none;
+    color: inherit; /*  the link will inherit the parent color*/
+}
+
+ul {
+    list-style: none;
+}
+
+img {
+    /* Prevents the image from exceeding the width available within the container */
+    max-width: 100%;
+    /* Makes the image behave like a block-level element, eliminating the text-alignment space below it.*/
+    display: block;
+}
+
+button,
+input,
+textarea {
+    font: inherit;
+}
+
+button {
+    cursor: pointer;
+}
+
+/* ==============================
+   04. Header & Navigation
+================================= */
+
+.header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 24px 8%;
+    background-color: var(--primary-color);
+    color: var(--white);
+}
+
+.logo {
+    font-size: 28px;
+    font-weight: 800;
+    letter-spacing: 2px;
+    color: var(--white);
+}
+
+.logo span {
+    color: var(--accent-color);
+}
+
+.navigation ul {
+    display: flex;
+    align-items: center;
+    gap: 32px;
+}
+
+.navigation a {
+    font-size: 15px;
+    font-weight: 500;
+    position: relative;
+    padding: 8px 0;
+    transition: color var(--transition-speed) ease;
+}
+
+/* preparation for the line*/
+.navigation a:hover
+.navigation a:focus-visible {
+    color: var(--accent-color);
+}
+
+.navigation a::after {
+    content: "";
+    position: absolute;
+    left: 0;
+    bottom: 0;
+    width: 0;
+    height: 2px;
+    background-color: var(--accent-color);
+    transition: width var(--transition-speed) ease;
+}
+/* applying the line*/
+.navigation a:hover::after,
+.navigation a:focus-visible::after {
+    width: 100%;
+}
+
