@@ -212,6 +212,10 @@ button {
     transform: scale(1.2);
 }
 
+/* ==============================
+   10. Hero Slider Animation
+================================= */
+
 @keyframes fadeInUp {
     from {
         opacity: 0;
@@ -223,12 +227,12 @@ button {
     }
 }
 
-.hero-content h1 {
-    animation: fadeInUp 1s ease both;
+.hero-content.animate h1 {
+    animation: fadeInUp 0.7s ease both;
 }
 
-.hero-content p {
-    animation: fadeInUp 1s ease 0.3s both;
+.hero-content.animate p {
+    animation: fadeInUp 0.7s ease 0.2s both;
 }
 
 /* ==============================

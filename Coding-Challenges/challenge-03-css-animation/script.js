@@ -55,6 +55,8 @@ const nextButton = document.querySelector(".slider-arrow.next");
 
 const dots = document.querySelectorAll(".slider-dots .dot");
 
+const heroContent = document.querySelector(".hero-content");
+
 //Now, let's create the function responsible for updating the content.
 
 /*Logic in natural language
@@ -74,6 +76,13 @@ function showSlide(index) {
     });
 
     dots[index].classList.add("active");
+
+    // Restart CSS animation
+    heroContent.classList.remove("animate");
+
+    void heroContent.offsetWidth;
+
+    heroContent.classList.add("animate");
 }
 
 
