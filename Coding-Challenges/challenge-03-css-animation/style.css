@@ -519,3 +519,20 @@ button {
     color: #999999;
     margin: 0;
 }
+
+/* ==============================
+   09. Reveal on Scroll
+================================= */
+/* js-enabled, ensures that the content remains visible in case JavaScript does not work.*/
+.js-enabled .reveal {
+    opacity: 0;
+    transform: translateY(40px);
+    transition: opacity 0.8s ease, transform 0.8s ease;
+}
+
+/*JavaScript will add the class `visible` to the element that has the class `reveal`*/
+
+.js-enabled .reveal.visible {
+    opacity: 1;
+    transform: translateY(0);
+}
