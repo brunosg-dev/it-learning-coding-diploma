@@ -632,7 +632,7 @@ button {
 }
 
     .hero-content h1 {
-        font-size: 56px;
+        font-size: 50px;
     }
 
     .hero-content p {
@@ -660,3 +660,80 @@ button {
 
 }
 
+/* Mobile */
+
+@media (max-width: 600px) {
+
+    .header {
+        padding: 16px 6%;
+    }
+
+    .hero-content {
+        width: 75%;
+    }
+
+    .hero-content h1 {
+        font-size: 36px;
+    }
+
+    .hero-content p {
+        font-size: 16px;
+    }
+
+    .slider-arrow {
+        width: 34px;
+        height: 34px;
+    }
+
+    .slider-arrow.prev {
+        left: 10px;
+    }
+
+    .slider-arrow.next {
+        right: 10px;
+    }
+
+    .slider-dots {
+        bottom: 15%;
+    }
+
+    .about-section {
+        padding: 40px 6%;
+        gap: 30px;
+    }
+
+    .about-content h2 {
+        font-size: 28px;
+    }
+
+    .sponsors-section {
+        padding: 40px 6%;
+    }
+
+    .cards-section {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+        gap: 15px;
+    }
+
+    .sponsor-card {
+        font-size: 16px;
+        padding: 25px 10px;
+    }
+
+    .footer-content {
+        grid-template-columns: 1fr;
+        width: 88%;
+        gap: 40px;
+        padding: 40px 0;
+    }
+
+    .sitemap,
+    .footer-logo {
+        justify-self: start;
+    }
+
+    .footer-copyright {
+        padding: 20px 6%;
+    }
+
+}
