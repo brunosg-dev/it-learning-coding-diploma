@@ -116,4 +116,67 @@ dots.forEach((dot, index) => {
 
 });
 
+/* ==============================
+   03. Mobile Navigation
+================================= */
+
+const menuToggle = document.querySelector(".menu-toggle");
+const navigation = document.querySelector(".navigation");
+const navigationLinks = document.querySelectorAll(".navigation a");
+
+function closeMenu() {
+    menuToggle.classList.remove("active");
+    navigation.classList.remove("active");
+
+    menuToggle.setAttribute("aria-expanded", "false");
+    menuToggle.setAttribute("aria-label", "Open navigation menu");
+}
+
+menuToggle.addEventListener("click", () => {
+
+    const isOpen = navigation.classList.toggle("active");
+
+    menuToggle.classList.toggle("active", isOpen);
+
+    menuToggle.setAttribute("aria-expanded", String(isOpen));
+
+    menuToggle.setAttribute(
+        "aria-label",
+        isOpen ? "Close navigation menu" : "Open navigation menu"
+    );
+
+});
+
+navigationLinks.forEach((link) => {
+
+    link.addEventListener("click", closeMenu);
+
+});
+
+/*automatically closes a mobile navigation menu when a user widens their browser window past 1025 pixels. 
+It prevents a mobile drawer or hamburger menu from staying stuck open if the screen switches to a desktop layout */
+
+const desktopScreen = window.matchMedia("(min-width: 1025px)");
+
+desktopScreen.addEventListener("change", (event) => {
+
+    if (event.matches) {
+        closeMenu();
+    }
+
+});
+
+//allow the user to close the menu by pressing Escape.
+document.addEventListener("keydown", (event) => {
+
+    if (event.key === "Escape" &&
+        navigation.classList.contains("active")) {
+
+        closeMenu();
+        menuToggle.focus();
+
+    }
+
+});
+
 document.documentElement.classList.add("js-enabled");
