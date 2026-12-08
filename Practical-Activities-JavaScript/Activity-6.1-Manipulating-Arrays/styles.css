@@ -88,3 +88,39 @@ body {
     background-color: #1d4ed8;
 }
 
+/* ===== ARRAY DISPLAY ===== */
+
+.array-display {
+    background-color: #1e293b;
+    margin-top: 24px;
+    padding: 24px;
+    border: 1px solid #334155;
+    border-radius: 12px;
+}
+
+.array-display h2 {
+    font-size: 1.25rem;
+    margin-bottom: 20px;
+}
+
+#arrayElements {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 12px;
+    min-height: 80px;
+    padding: 16px;
+    background-color: #0f172a;
+    border: 1px solid #334155;
+    border-radius: 6px;
+}
+
+.array-info {
+    margin-top: 16px;
+    color: #94a3b8;
+    font-size: 0.875rem;
+}
+
+#arrayLength {
+    color: #60a5fa;
+    font-weight: bold;
+}
