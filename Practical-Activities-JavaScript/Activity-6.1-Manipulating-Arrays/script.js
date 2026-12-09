@@ -110,3 +110,5 @@ removeLast.addEventListener("click", removeLastElement);
 removeFirst.addEventListener("click", removeFirstElement);
 removeIndex.addEventListener("click", removeIndexElement);
 
+//Module 6 array manipulator activity completed.
+
