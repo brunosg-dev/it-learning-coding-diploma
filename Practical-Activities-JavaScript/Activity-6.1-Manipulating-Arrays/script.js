@@ -46,21 +46,44 @@ function addFirstElement() {
 }
 
 function removeLastElement() {
+    if (array.length === 0) {
+        alert("The array is empty.");
+        return;
+    }
     array.pop();
     displayArray();
 }
 
 function removeFirstElement() {
+    if (array.length === 0) {
+        alert("The array is empty.");
+        return;
+    }
     array.shift();
     displayArray();
 }
 
 function removeIndexElement() {
+    if (array.length === 0) {
+        alert("The array is empty.");
+        return;
+    }
+
     const index = Number(indexInput.value);
 
-    array.splice(index, 1);
+    if (
+        indexInput.value === "" ||
+        !Number.isInteger(index) ||
+        index < 0 ||
+        index >= array.length
+    ) {
+        alert("Please enter a valid index.");
+        return;
+    }
 
+    array.splice(index, 1);
     displayArray();
+     indexInput.value = "";
 }
 
 //This function ensures that, whenever we update the interface, the previous content is removed to avoid duplication.
