@@ -22,15 +22,27 @@ const arrayLength = document.querySelector("#arrayLength");
 // ===== FUNCTIONS =====
 
 function addLastElement() {
-    const value = elementInput.value;
+    const value = elementInput.value.trim();
+
+    if (value === "") {
+        alert("Please enter a valid element.");
+        return;
+    }
     array.push(value);
     displayArray();
+    elementInput.value = "";
 }
 
 function addFirstElement() {
-    const value = elementInput.value;
+    const value = elementInput.value.trim();
+
+    if (value === "") {
+        alert("Please enter a valid element.");
+        return;
+    }
     array.unshift(value);
     displayArray();
+    elementInput.value = "";
 }
 
 function removeLastElement() {
