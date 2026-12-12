@@ -1,5 +1,5 @@
 /* ========================================
-   01. DESIGN SYSTEM
+   01. DESIGN SYSTEM - Defines reusable values. Our toolbox.
 ======================================== */
 
 :root {
@@ -38,5 +38,67 @@
     --transition: 0.3s ease;
 }
 
+/* ========================================
+   02. RESET - Remove unwanted styles from the browser.	Clean up the environment.
+======================================== */
 
+*,
+*::before,
+*::after {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+img {
+    display: block;
+    max-width: 100%;
+}
+
+a {
+    text-decoration: none;
+    color: inherit;
+}
+
+ul {
+    list-style: none;
+}
+
+button,
+input,
+select,
+textarea {
+    font: inherit;
+}
+
+/* ========================================
+   03. GLOBAL STYLES - Establishes the default appearance of the site.	Prepare the environment.
+======================================== */
+
+html {
+    scroll-behavior: smooth;
+}
+
+body {
+    font-family: var(--font-body);
+    background-color: var(--color-background);
+    color: var(--color-dark);
+    line-height: 1.6;
+    min-height: 100vh;
+}
+
+h1,h2,h3 {
+    font-family: var(--font-heading);
+    line-height: 1.2;
+}
+
+.container {
+    width: 90%;
+    max-width: var(--container-width);
+    margin-inline: auto; /* css logical property - margine left and right */
+}
+
+button {
+    cursor: pointer;
+}
 
