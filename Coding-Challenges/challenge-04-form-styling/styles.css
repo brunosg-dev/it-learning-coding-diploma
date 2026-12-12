@@ -1,0 +1,42 @@
+/* ========================================
+   01. DESIGN SYSTEM
+======================================== */
+
+:root {
+    /* Colours */
+   --color-primary: #C2410C;
+    --color-primary-hover: #9A3412;
+    --color-dark: #171717;
+    --color-background: #F5F5F5;
+    --color-white: #FFFFFF;
+    --color-muted: #64748B;
+    --color-border: #E2E8F0;
+    --color-error: #DC2626;
+    --color-success: #15803D;
+
+     /* Typography */
+    --font-heading: 'Poppins', sans-serif;
+    --font-body: 'Inter', sans-serif;
+
+    /* Spacing */
+    --spacing-xs: 4px;
+    --spacing-sm: 8px;
+    --spacing-md: 16px;
+    --spacing-lg: 24px;
+    --spacing-xl: 32px;
+    --spacing-xxl: 48px;
+
+    /* Border radius */
+    --radius-sm: 4px;
+    --radius-md: 8px;
+    --radius-lg: 16px;
+
+    /* Layout */
+    --container-width: 1200px;
+
+    /* Transitions */
+    --transition: 0.3s ease;
+}
+
+
+
