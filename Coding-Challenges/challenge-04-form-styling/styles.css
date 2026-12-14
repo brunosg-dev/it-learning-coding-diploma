@@ -95,10 +95,51 @@ h1,h2,h3 {
 .container {
     width: 90%;
     max-width: var(--container-width);
-    margin-inline: auto; /* css logical property - margine left and right */
+    margin-inline: auto; /* css logical property - margin left and right */
 }
 
 button {
     cursor: pointer;
 }
 
+/* ========================================
+   04. HEADER & NAVIGATION
+======================================== */
+
+.header {
+    background-color: var(--color-white);
+    border-bottom: 1px solid var(--color-border);
+    padding-block: var(--spacing-lg);
+}
+
+.header-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--spacing-xl);
+}
+
+.logo {
+    font-family: var(--font-heading);
+    font-size: 28px;
+    font-weight: 700;
+    letter-spacing: 3px;
+    color: var(--color-dark);
+}
+
+.nav-list {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-lg);
+}
+
+.nav-list a {
+    font-size: 14px;
+    font-weight: 500;
+    color: var(--color-dark);
+    transition: color var(--transition);
+}
+
+.nav-list a:hover {
+    color: var(--color-primary);
+}
