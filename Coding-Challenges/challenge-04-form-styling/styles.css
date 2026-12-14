@@ -144,6 +144,10 @@ button {
     color: var(--color-primary);
 }
 
+.nav-list a.active {
+    color: var(--color-primary);
+}
+
 /* Search, Help and Shopping Cart style*/
 .header-actions {
     display: flex;
@@ -204,4 +208,12 @@ button {
 
 .search-input:focus {
     outline: none;
+}
+
+.nav-list a:focus-visible,
+.logo:focus-visible,
+.icon-btn:focus-visible,
+.search-btn:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
 }
