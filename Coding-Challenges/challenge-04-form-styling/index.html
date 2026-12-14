@@ -8,6 +8,8 @@
     <title>LUMINA | Capture the Extraordinary</title>
 
     <link rel="stylesheet" href="styles.css">
+    <!-- Font Awesome -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.7.2/css/all.min.css">
     <script src="script.js" defer></script>
 </head>
 
@@ -35,10 +37,27 @@
                 </ul>
 
             </nav>
-
+            <!-- Search, Help and Shopping Cart -->
             <div class="header-actions">
 
-                <!-- Search, Help and Shopping Cart -->
+                <form class="search-form" role="search">
+
+                    <input type="search" name="search" placeholder="Search..." aria-label="Search products"
+                        class="search-input">
+
+                    <button type="submit" class="search-btn" aria-label="Search">
+                        <i class="fa-solid fa-magnifying-glass"></i>
+                    </button>
+
+                </form>
+
+                <button type="button" class="icon-btn" aria-label="Help">
+                    <i class="fa-regular fa-circle-question"></i>
+                </button>
+
+                <button type="button" class="icon-btn" aria-label="Shopping cart">
+                    <i class="fa-solid fa-cart-shopping"></i>
+                </button>
 
             </div>
 

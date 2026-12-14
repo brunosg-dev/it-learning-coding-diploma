@@ -143,3 +143,65 @@ button {
 .nav-list a:hover {
     color: var(--color-primary);
 }
+
+/* Search, Help and Shopping Cart style*/
+.header-actions {
+    display: flex;
+    align-items: center;
+    gap: var(--spacing-md);
+}
+
+.search-form {
+    display: flex;
+    align-items: center;
+    width: 180px;
+    background-color: var(--color-background);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    overflow: hidden;
+}
+
+.search-input {
+    width: 100%;
+    min-width: 0;
+    padding: var(--radius-sm) var(--spacing-md);
+    background-color: transparent;
+    border: none;
+    font-size: 14px;
+}
+
+.search-btn {
+    flex-shrink: 0;
+    padding: var(--spacing-sm);
+    background-color: transparent;
+    border: none;
+    color: var(--color-muted);
+}
+
+.icon-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    background-color: transparent;
+    border: none;
+    border-radius: var(--radius-md);
+    color: var(--color-dark);
+    font-size: 18px;
+    transition: background-color var(--transition),
+                color var(--transition);
+}
+
+.icon-btn:hover {
+    background-color: var(--color-background);
+    color: var(--color-primary);
+}
+
+.search-form:focus-within {
+    border-color: var(--color-primary);
+}
+
+.search-input:focus {
+    outline: none;
+}
