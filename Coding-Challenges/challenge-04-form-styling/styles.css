@@ -217,3 +217,71 @@ button {
     outline: 2px solid var(--color-primary);
     outline-offset: 3px;
 }
+
+/* ========================================
+   05. MAIN CONTENT
+======================================== */
+
+/* Hero Section */
+
+.hero {
+    padding-block: 96px;
+    text-align: center;
+}
+
+.hero-container {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: var(--spacing-lg);
+}
+
+.hero-label {
+    color: var(--color-primary);
+    font-size: 12px;
+    font-weight: 600;
+    letter-spacing: 3px;
+}
+
+.hero h1 {
+    max-width: 800px;
+    font-size: 64px;
+    font-weight: 700;
+}
+
+.hero p {
+    max-width: 560px;
+    font-size: 18px;
+    color: var(--color-muted);
+    line-height: 1.8;
+}
+
+/* Buttons */
+
+.btn {
+    display: inline-flex;
+    justify-content: center;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: var(--spacing-md) var(--spacing-xl);
+    border: 1px solid transparent;
+    border-radius: var(--radius-md);
+    font-weight: 600;
+    font-size: 16px;
+    transition: background-color var(--transition),
+                color var(--transition);
+}
+
+.btn-primary {
+    background-color: var(--color-primary);
+    color: var(--color-white);
+}
+
+.btn-primary:hover {
+    background-color: var(--color-primary-hover);
+}
+
+.btn:focus-visible {
+    outline: 2px solid var(--color-primary);
+    outline-offset: 3px;
+}
