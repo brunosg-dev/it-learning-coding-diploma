@@ -285,3 +285,33 @@ button {
     outline: 2px solid var(--color-primary);
     outline-offset: 3px;
 }
+
+/* Product Gallery */
+
+.gallery {
+    padding-bottom: 96px;
+}
+
+.gallery-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: var(--spacing-lg);
+}
+
+.gallery-item {
+    aspect-ratio: 4 / 5; /*-- For every four units of width, use five units of height (shape - Protrait 300 × 375px) --*/
+    border-radius: var(--radius-lg);
+    overflow: hidden;
+    background-color: var(--color-white);
+}
+
+.gallery-item img {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    transition: transform var(--transition);
+}
+
+.gallery-item:hover img {
+    transform: scale(1.05); /*-- Increase the visual size by 5% --*/
+}
