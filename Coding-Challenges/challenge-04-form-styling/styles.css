@@ -505,3 +505,56 @@ button {
     color: var(--color-muted);
 }
 
+/* ========================================
+   07. FORM VALIDATION
+======================================== */
+
+.error-message {
+    display: none;
+    font-size: 12px;
+    color: var(--color-error);
+    line-height: 1.4;
+}
+
+.form-group.is-invalid .error-message {
+    display: block;
+}
+
+.form-group.is-invalid input,
+.form-group.is-invalid select,
+.form-group.is-invalid textarea {
+    border-color: var(--color-error);
+}
+
+.form-group.is-invalid input:focus,
+.form-group.is-invalid select:focus,
+.form-group.is-invalid textarea:focus {
+    box-shadow: 0 0 0 3px var(--color-error-ring);
+}
+
+.form-group.is-valid input,
+.form-group.is-valid select,
+.form-group.is-valid textarea {
+    border-color: var(--color-success);
+}
+
+.form-group.is-valid input:focus,
+.form-group.is-valid select:focus,
+.form-group.is-valid textarea:focus {
+    box-shadow: 0 0 0 3px var(--color-success-ring);
+}
+
+.success-message {
+    margin-top: var(--spacing-lg);
+    padding: var(--spacing-md);
+    background-color: var(--color-success-ring);
+    color: var(--color-success);
+    border: 1px solid var(--color-success);
+    border-radius: var(--radius-md);
+    font-size: 14px;
+    text-align: center;
+}
+
+.success-message:empty {
+    display: none;
+}
