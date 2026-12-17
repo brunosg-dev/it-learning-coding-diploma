@@ -558,3 +558,33 @@ button {
 .success-message:empty {
     display: none;
 }
+
+/* ========================================
+   08. FOOTER
+======================================== */
+
+.footer {
+    padding-block: var(--spacing-xl);
+    background-color: var(--color-dark);
+    color: var(--color-white);
+}
+
+.footer-container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: var(--spacing-lg);
+}
+
+.footer-logo {
+    font-family: var(--font-heading);
+    font-size: 24px;
+    font-weight: 700;
+    letter-spacing: 3px;
+}
+
+.footer p,
+.footer small {
+    font-size: 13px;
+    color: #CBD5E1;
+}
