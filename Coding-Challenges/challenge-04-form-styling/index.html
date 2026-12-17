@@ -133,7 +133,7 @@
         </section>
     </main>
 
-    <!-- CONTACT FORM & MODAL -->
+    <!------------------------- CONTACT FORM & MODAL ------------------------->
 
     <dialog class="contact-modal" id="contact-modal" aria-labelledby="modal-title" aria-describedby="modal-description">
 
@@ -160,7 +160,78 @@
         </div>
 
         <!-- CONTACT FORM -->
+        
+        <form class="contact-form" id="contact-form">
 
+            <!-- Inquiry Information -->
+
+            <div class="form-column">
+
+                <div class="form-group">
+
+                    <label for="topic">Inquiry Topic</label>
+
+                    <select id="topic" name="topic" required>
+
+                        <option value="">Select a topic</option>
+                        <option value="products">Product Information</option>
+                        <option value="orders">Order Support</option>
+                        <option value="technical">Technical Support</option>
+                        <option value="general">General Inquiry</option>
+
+                    </select>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="message">Message</label>
+
+                    <textarea id="message" name="message" placeholder="How can we help you?" rows="7"
+                        required></textarea>
+
+                </div>
+
+            </div>
+
+            <!-- Personal Information -->
+
+            <div class="form-column">
+
+                <div class="form-group">
+
+                    <label for="first-name">First Name</label>
+
+                    <input type="text" id="first-name" name="firstName" placeholder="Enter your first name"
+                        autocomplete="given-name" required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="last-name">Last Name</label>
+
+                    <input type="text" id="last-name" name="lastName" placeholder="Enter your last name"
+                        autocomplete="family-name" required>
+
+                </div>
+
+                <div class="form-group">
+
+                    <label for="email">Email Address</label>
+
+                    <input type="email" id="email" name="email" placeholder="Enter your email" autocomplete="email"
+                        required>
+
+                </div>
+
+                <button type="submit" class="btn btn-primary">
+                    Send Message
+                </button>
+
+            </div>
+
+        </form>
     </dialog>
 
 </body>
