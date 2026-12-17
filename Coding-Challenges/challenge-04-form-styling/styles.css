@@ -397,3 +397,74 @@ button {
     outline-offset: 3px;
 }
 
+/* Contact Form Layout */
+
+.contact-form {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: var(--spacing-xl);
+}
+
+.form-column {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-md);
+    min-width: 0; /*-- By adding min-width: 0 to the columns, we allow them to shrink when necessary, facilitating the form's responsive behavior. --*/
+}
+
+.form-group {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+}
+
+.form-group label {
+    font-size: 14px;
+    font-weight: 600;
+    color: var(--color-dark);
+}
+
+/* Form Elements */
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    min-width: 0;
+    padding: 12px var(--spacing-md);
+    background-color: var(--color-white);
+    border: 1px solid var(--color-border);
+    border-radius: var(--radius-md);
+    color: var(--color-dark);
+    font-size: 14px;
+    line-height: 1.5;
+    transition: border-color var(--transition),
+                box-shadow var(--transition);
+}
+
+.form-group input::placeholder,
+.form-group textarea::placeholder {
+    color: var(--color-muted);
+    opacity: 1;
+}
+
+.form-group textarea {
+    min-height: 180px;
+    resize: vertical; /*-- The resize property controls whether the user can manually resize an element --*/
+}
+
+.form-group select {
+    appearance: none; /*-- This property allows for the removal of some of the native appearance of certain interface elements --*/
+    cursor: pointer;
+    padding-inline-end: 40px;
+
+    background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='16' height='16' viewBox='0 0 24 24' fill='none' stroke='%2364748B' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'%3E%3Cpath d='m6 9 6 6 6-6'/%3E%3C/svg%3E");
+
+    background-repeat: no-repeat;
+    background-position: right 16px center;
+}
+
+.contact-form .btn {
+    width: 100%;
+    margin-top: var(--spacing-sm);
+}
