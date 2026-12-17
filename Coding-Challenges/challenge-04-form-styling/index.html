@@ -135,7 +135,8 @@
 
     <!------------------------- CONTACT FORM & MODAL ------------------------->
 
-    <dialog class="contact-modal" id="contact-modal" aria-labelledby="modal-title" aria-describedby="modal-description" open>
+    <dialog class="contact-modal" id="contact-modal" aria-labelledby="modal-title" aria-describedby="modal-description"
+        open>
 
         <div class="modal-header">
 
@@ -148,6 +149,9 @@
                 <p id="modal-description">
                     Have a question? We'd love to hear from you.
                 </p>
+                <small class="required-note">
+                    Fields marked with * are required.
+                </small>
 
             </div>
 
@@ -180,6 +184,7 @@
                         <option value="general">General Inquiry</option>
 
                     </select>
+                    <small class="error-message" id="topic-error"></small>
 
                 </div>
 
@@ -189,6 +194,7 @@
 
                     <textarea id="message" name="message" placeholder="How can we help you?" rows="7"
                         required></textarea>
+                    <small class="error-message" id="message-error"></small>
 
                 </div>
 
@@ -204,6 +210,7 @@
 
                     <input type="text" id="first-name" name="firstName" placeholder="Enter your first name"
                         autocomplete="given-name" required>
+                    <small class="error-message" id="first-name-error"></small>
 
                 </div>
 
@@ -213,6 +220,7 @@
 
                     <input type="text" id="last-name" name="lastName" placeholder="Enter your last name"
                         autocomplete="family-name" required>
+                    <small class="error-message" id="last-name-error"></small>
 
                 </div>
 
@@ -222,6 +230,7 @@
 
                     <input type="email" id="email" name="email" placeholder="Enter your email" autocomplete="email"
                         required>
+                    <small class="error-message" id="email-error"></small>
 
                 </div>
 
