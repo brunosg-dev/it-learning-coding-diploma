@@ -144,7 +144,7 @@ contactForm.addEventListener('submit', (event) => {
     // Display success message (simulated submission)
 
     successMessage.textContent =
-        'Thank you! Your message has been submitted successfully.';
+        'Thank you! Form validated successfully. This is a demo submission.';
 
 
     // Reset all form fields
